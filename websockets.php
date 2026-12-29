@@ -15,7 +15,7 @@ Because we are running
 */
 // Port 443 = SSL
 
-$servaddress = "74.208.203.29";
+$servaddress = "<Server IP>";
 $address = '0.0.0.0';
 $port = 80;
 
