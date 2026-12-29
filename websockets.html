@@ -2,7 +2,7 @@
 <body>
     <div id="root"></div>
     <script>
-        var host = 'wss://74.208.203.29:80/websockets.php';
+        var host = 'wss://<Server IP>/websockets.php';
         var socket = new WebSocket(host);
         socket.onmessage = function(e) {
             document.getElementById('root').innerHTML = e.data;
